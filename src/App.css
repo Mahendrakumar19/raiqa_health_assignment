@@ -1,38 +1,66 @@
-.App {
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
   text-align: center;
+  margin-top: 200px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.counter-section {
+  margin-bottom: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.counter-value {
+  margin: 0 10px;
+  font-size: 18px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+button {
+  padding: 5px 12px;
+  border: none;
+  background-color: #1976d2;
   color: white;
+  cursor: pointer;
+  border-radius: 4px;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background-color: #1565c0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.add-btn {
+  margin-left: 50px;
+}
+
+.reset-btn {
+  margin-left: 25px;
+}
+
+.action-buttons {
+  margin-bottom: 20px;
+}
+
+.number-list {
+  list-style: none;
+  padding: 0;
+}
+
+.number-list li {
+  margin: 5px auto;
+  width: 100px;
+  border-radius: 4px;
+  padding: 4px;
+  background-color: #f0f0f0;
+}
+
+.highlight-max {
+  background-color: lightgreen;
+}
+
+.highlight-min {
+  background-color: lightcoral;
 }
